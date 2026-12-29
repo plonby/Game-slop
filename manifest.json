@@ -1,0 +1,15 @@
+{
+  "name": "Chronicles Unwritten",
+  "short_name": "Chronicles",
+  "description": "An endless medieval world that writes its own history.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#17121e",
+  "theme_color": "#17121e",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
